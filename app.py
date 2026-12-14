@@ -35,7 +35,7 @@ st.markdown("""
 <div class="hero">
   <div class="pill">✨ YOUR PERSONAL STUDY SPACE</div>
   <h1>StudyNest AI</h1>
-  <p>Your Personal Study Companion</p>S
+  <p>Your Personal Study Companion</p>
 </div>
 """, unsafe_allow_html=True)
 
