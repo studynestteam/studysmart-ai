@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from datetime import date, timedelta, time
 
-st.set_page_config(page_title="StudySmart AI", page_icon="📚", layout="wide")
+st.set_page_config(page_title="StudyNest AI", page_icon="🎓", layout="wide")
 
 st.markdown("""
 <style>
@@ -33,16 +33,16 @@ if "plan" not in st.session_state:
 
 st.markdown("""
 <div class="hero">
-  <div class="pill">✦ YOUR PERSONAL AI STUDY COMPANION</div>
-  <h1>StudySmart AI</h1>
-  <p>Plan smarter. Study better. Make every study session count.</p>
+  <div class="pill">✨ YOUR PERSONAL STUDY SPACE</div>
+  <h1>StudyNest AI</h1>
+  <p>Your Personal Study Companion</p>S
 </div>
 """, unsafe_allow_html=True)
 
 st.markdown("### Welcome to your smarter study routine")
 st.write("Create a study plan based on your subjects, exam date, available hours and the topics you want to focus on. Your plan adjusts its priorities to give extra attention to challenging subjects.")
 
-team = ["Ishmeet", "Jasleen", "Amrit", "Dhwani", "Falak"]
+team = ["Ishmeet", "Amrit", "Jasleen", "Dhwani", "Falak"]
 cols = st.columns(5)
 for col, name in zip(cols, team):
     with col:
@@ -157,4 +157,4 @@ with tab4:
         st.markdown(f'<div class="panel"><b>✦ {title}</b><br><span class="small-muted">{body}</span></div>', unsafe_allow_html=True)
 
 st.divider()
-st.markdown("<div style='text-align:center;color:#77758f;padding:8px'>Made with care by Ishmeet • Jasleen • Amrit • Dhwani • Falak<br>StudySmart AI | AI-Based Smart Study Planner for Students</div>", unsafe_allow_html=True)
+st.markdown("<div style='text-align:center;color:#77758f;padding:8px'>Made with care by Ishmeet • Amrit • Jasleen • Dhwani • Falak<br>StudySmart AI | AI-Based Smart Study Planner for Students</div>", unsafe_allow_html=True)
