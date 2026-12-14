@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from datetime import date, timedelta, time
 
-st.set_page_config(page_title="StudyNest AI", page_icon="🎓", layout="wide")
+st.set_page_config(page_title="StudyNest AI", page_icon="logo.png.jpeg", layout="wide")
 
 st.markdown("""
 <style>
